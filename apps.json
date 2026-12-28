@@ -1,0 +1,104 @@
+[
+  {
+    "id": "whisker",
+    "type": "Photo editor",
+    "platforms": "Android, iPhone, iPad, browser",
+    "chips": [
+      "Android",
+      "iPhone and iPad (early beta)",
+      "Browser (beta)",
+      "Photo editor"
+    ]
+  },
+  {
+    "id": "satchel",
+    "type": "Clipboard manager",
+    "platforms": "Mac, Windows, Linux",
+    "chips": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ]
+  },
+  {
+    "id": "chatabby",
+    "type": "Chat",
+    "platforms": "Mac, Windows, Linux",
+    "chips": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Chat"
+    ]
+  },
+  {
+    "id": "pawnorama",
+    "type": "Live wallpapers",
+    "platforms": "Mac, Windows, Linux, Android, iPad",
+    "chips": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Android",
+      "iPad",
+      "Wallpaper"
+    ]
+  },
+  {
+    "id": "scratchpawd",
+    "type": "Notes",
+    "platforms": "Android tablet, iPad, iPhone, browser",
+    "chips": [
+      "Android tablet",
+      "iPad and iPhone, early beta",
+      "Browser"
+    ]
+  },
+  {
+    "id": "monieover",
+    "type": "Money lists",
+    "platforms": "Android, iPhone, iPad",
+    "chips": [
+      "Android",
+      "iPhone",
+      "iPad",
+      "Finance"
+    ]
+  },
+  {
+    "id": "purraoke-web",
+    "type": "Karaoke",
+    "platforms": "Browser",
+    "chips": [
+      "Web",
+      "Karaoke"
+    ]
+  },
+  {
+    "id": "catsnip",
+    "type": "Screenshots",
+    "platforms": "Chrome, Edge, Brave",
+    "chips": [
+      "Chrome extension",
+      "Screenshots"
+    ]
+  },
+  {
+    "id": "tabbyshot",
+    "type": "Screenshots",
+    "platforms": "Chrome, Edge, Brave",
+    "chips": [
+      "Chrome extension",
+      "Screenshots"
+    ]
+  },
+  {
+    "id": "meowdo",
+    "type": "To-dos",
+    "platforms": "Chrome, Edge, Brave",
+    "chips": [
+      "Chrome extension",
+      "To-dos"
+    ]
+  }
+]

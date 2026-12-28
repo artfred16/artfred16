@@ -8,6 +8,7 @@ I'm a full stack developer in the Philippines. At work I build online stores, ER
 
 Free, with no account to make with me and no ads of mine. Several are still in beta.
 
+<!-- apps:start -->
 <table>
   <tr>
     <td width="10%" align="center"><a href="https://artfred16.github.io/releases/whisker/"><img src="https://artfred16.github.io/releases/assets/img/whisker/icon.png" width="56" height="56" alt="Whisker Shutter icon"></a></td>
@@ -23,7 +24,7 @@ Free, with no account to make with me and no ads of mine. Several are still in b
   </tr>
   <tr>
     <td width="10%" align="center"><a href="https://artfred16.github.io/releases/scratchpawd/"><img src="https://artfred16.github.io/releases/assets/img/scratchpawd/icon.png" width="56" height="56" alt="Scratchpawd icon"></a></td>
-    <td width="40%"><a href="https://artfred16.github.io/releases/scratchpawd/"><b>Scratchpawd</b></a><br>Handwritten notes, every feature free.<br><sub>Notes · Android tablet, iPad, iPhone, browser</sub></td>
+    <td width="40%"><a href="https://artfred16.github.io/releases/scratchpawd/"><b>Scratchpawd</b></a><br>Handwritten notes, every feature free<br><sub>Notes · Android tablet, iPad, iPhone, browser</sub></td>
     <td width="10%" align="center"><a href="https://artfred16.github.io/releases/monieover/"><img src="https://artfred16.github.io/releases/assets/img/monieover/icon.png" width="56" height="56" alt="Monieover icon"></a></td>
     <td width="40%"><a href="https://artfred16.github.io/releases/monieover/"><b>Monieover</b></a><br>Plus, minus, monieover.<br><sub>Money lists · Android, iPhone, iPad</sub></td>
   </tr>
@@ -40,6 +41,7 @@ Free, with no account to make with me and no ads of mine. Several are still in b
     <td width="40%"><a href="https://artfred16.github.io/releases/meowdo/"><b>Meowdo</b></a><br>Your to-dos, one click away.<br><sub>To-dos · Chrome, Edge, Brave</sub></td>
   </tr>
 </table>
+<!-- apps:end -->
 
 ## What I work with
 
