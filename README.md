@@ -1,4 +1,4 @@
-# Hi, I'm Artfred
+# <a href="https://artfred16.github.io/"><img src="https://artfred16.github.io/brand/apple-touch-icon.png" width="40" height="40" alt="Artfred's logo"></a> Hi, I'm Artfred
 
 I'm a full stack developer in the Philippines. At work I build online stores, ERPs and admin tools with **Laravel** and **Vue.js**. Outside work I make small, free apps for desktop, phone and browser, and yes, most of them are named after cats.
 
