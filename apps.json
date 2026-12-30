@@ -100,5 +100,15 @@
       "Chrome extension",
       "To-dos"
     ]
+  },
+  {
+    "id": "copeecat",
+    "type": "Coffee chats",
+    "platforms": "Slack",
+    "chips": [
+      "Slack",
+      "By invitation",
+      "Coffee chats"
+    ]
   }
 ]
