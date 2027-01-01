@@ -29,8 +29,8 @@ Free, with no account to make with me and no ads of mine. Several are still in b
     <td width="40%"><a href="https://artfred16.github.io/releases/monieover/"><b>Monieover</b></a><br>Plus, minus, monieover.<br><sub>Money lists · Android, iPhone, iPad</sub></td>
   </tr>
   <tr>
-    <td width="10%" align="center"><a href="https://artfred16.github.io/releases/purraoke-web/"><img src="https://artfred16.github.io/releases/assets/img/purraoke-web/icon.png" width="56" height="56" alt="Purraoke Web icon"></a></td>
-    <td width="40%"><a href="https://artfred16.github.io/releases/purraoke-web/"><b>Purraoke Web</b></a><br>Everyone gets a turn.<br><sub>Karaoke · Browser</sub></td>
+    <td width="10%" align="center"><a href="https://artfred16.github.io/releases/calicroon-web/"><img src="https://artfred16.github.io/releases/assets/img/calicroon-web/icon.png" width="56" height="56" alt="Calicroon Web icon"></a></td>
+    <td width="40%"><a href="https://artfred16.github.io/releases/calicroon-web/"><b>Calicroon Web</b></a><br>Everyone gets a turn.<br><sub>Karaoke · Browser</sub></td>
     <td width="10%" align="center"><a href="https://artfred16.github.io/releases/catsnip/"><img src="https://artfred16.github.io/releases/assets/img/catsnip/icon.png" width="56" height="56" alt="Catsnip icon"></a></td>
     <td width="40%"><a href="https://artfred16.github.io/releases/catsnip/"><b>Catsnip</b></a><br>Snip it. Mark it. Grab the text.<br><sub>Screenshots · Chrome, Edge, Brave</sub></td>
   </tr>
