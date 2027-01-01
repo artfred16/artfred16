@@ -1,6 +1,6 @@
 # <a href="https://artfred16.github.io/"><img src="https://artfred16.github.io/brand/apple-touch-icon.png" width="40" height="40" alt="Artfred's logo"></a> Hi, I'm Artfred
 
-I'm a full stack developer in the Philippines. At work I build online stores, ERPs and admin tools with **Laravel** and **Vue.js**. Outside work I make small, free apps for desktop, phone, browser and now Slack, and yes, most of them are named after cats.
+I'm a full stack developer in the Philippines. At work I build online stores, ERPs and admin tools with **Laravel** and **Vue.js**. Outside work I make small, free apps and games for desktop, phone, browser and now Slack, and yes, most of them are named after cats.
 
 [Portfolio](https://artfred16.github.io/) · [All my apps](https://artfred16.github.io/releases/) · [LinkedIn](https://www.linkedin.com/in/artfreddelacruz/) · [Buy me a coffee](https://buymeacoffee.com/artfred16)
 
@@ -43,6 +43,8 @@ Free, with no account to make with me and no ads of mine. Several are still in b
   <tr>
     <td width="10%" align="center"><a href="https://artfred16.github.io/releases/copeecat/"><img src="https://artfred16.github.io/releases/assets/img/copeecat/icon.png" width="56" height="56" alt="Copeecat icon"></a></td>
     <td width="40%"><a href="https://artfred16.github.io/releases/copeecat/"><b>Copeecat</b></a><br>Coffee chats for your team, paired up in Slack.<br><sub>Coffee chats · Slack</sub></td>
+    <td width="10%" align="center"><a href="https://artfred16.github.io/releases/pawtluck/"><img src="https://artfred16.github.io/releases/assets/img/pawtluck/icon.png" width="56" height="56" alt="Pawtluck icon"></a></td>
+    <td width="40%"><a href="https://artfred16.github.io/releases/pawtluck/"><b>Pawtluck</b></a><br>Little games for teams far apart<br><sub>Team games · Browser</sub></td>
   </tr>
 </table>
 <!-- apps:end -->

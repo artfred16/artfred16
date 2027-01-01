@@ -110,5 +110,14 @@
       "By invitation",
       "Coffee chats"
     ]
+  },
+  {
+    "id": "pawtluck",
+    "type": "Team games",
+    "platforms": "Browser",
+    "chips": [
+      "Browser (beta)",
+      "Team games"
+    ]
   }
 ]
